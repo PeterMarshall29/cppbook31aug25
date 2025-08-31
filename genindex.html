@@ -1,0 +1,947 @@
+
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Index &#8212; Introduction to C++ Programming</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+
+  
+  <link href="_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css" />
+    <link rel="stylesheet" type="text/css" href="_static/copybutton.css" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.8ecb98da25f57f5357bf6f572d296f466b2cfe2517ffebfabe82451661e28f02.css" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css" />
+    <link rel="stylesheet" type="text/css" href="_static/tabs.css" />
+    <link rel="stylesheet" type="text/css" href="_static/proof.css" />
+    <link rel="stylesheet" type="text/css" href="_static/exercise.css" />
+    <link rel="stylesheet" type="text/css" href="_static/example.css" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.4cbf315f70debaebd550c87a6162cf0f.min.css" />
+    <link rel="stylesheet" type="text/css" href="_static/custom.css" />
+    <link rel="stylesheet" type="text/css" href="_static/game.css" />
+    <link rel="stylesheet" type="text/css" href="_static/highscores.css" />
+    <link rel="stylesheet" type="text/css" href="_static/quiz.css" />
+    <link rel="stylesheet" type="text/css" href="_static/tippy.css" />
+  
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+    <script data-url_root="./" id="documentation_options" src="_static/documentation_options.js"></script>
+    <script src="_static/doctools.js"></script>
+    <script src="_static/sphinx_highlight.js"></script>
+    <script src="_static/clipboard.min.js"></script>
+    <script src="_static/copybutton.js"></script>
+    <script src="_static/scripts/sphinx-book-theme.js"></script>
+    <script src="_static/tabs.js"></script>
+    <script>let toggleHintShow = 'Click to show';</script>
+    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="_static/togglebutton.js"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script src="_static/design-tabs.js"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="_static/sphinx-thebe.js"></script>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/mermaid@11.2.0/dist/mermaid.esm.min.mjs"></script>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/@mermaid-js/layout-elk@0.1.4/dist/mermaid-layout-elk.esm.min.mjs"></script>
+    <script type="module">import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11.2.0/dist/mermaid.esm.min.mjs";import elkLayouts from "https://cdn.jsdelivr.net/npm/@mermaid-js/layout-elk@0.1.4/dist/mermaid-layout-elk.esm.min.mjs";mermaid.registerLayoutLoaders(elkLayouts);mermaid.initialize({startOnLoad:false});</script>
+    <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+    <script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11.2.0/dist/mermaid.esm.min.mjs";
+window.addEventListener("load", () => mermaid.run());
+</script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'genindex';</script>
+    <script src="_static/end.js"></script>
+    <script src="_static/game.js"></script>
+    <script src="_static/highscores.js"></script>
+    <link rel="index" title="Index" href="#" />
+    <link rel="search" title="Search" href="search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  </head>
+  
+  
+  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
+  
+  <input type="checkbox"
+          class="sidebar-toggle"
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
+  
+  <div class="search-button__wrapper">
+    <div class="search-button__overlay"></div>
+    <div class="search-button__search-container">
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         id="search-input"
+         placeholder="Search this book..."
+         aria-label="Search this book..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form></div>
+  </div>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <div class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="intro.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="_static/logo2big.png" class="logo__image only-light" alt="Introduction to C++ Programming - Home"/>
+    <script>document.write(`<img src="_static/logo2big.png" class="logo__image only-dark" alt="Introduction to C++ Programming - Home"/>`);</script>
+  
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+ <script>
+ document.write(`
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <span class="search-button__default-text">Search</span>
+    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+   </button>
+ `);
+ </script></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1">
+                <a class="reference internal" href="intro.html">
+                    Introducton to the C++ Programming Language
+                </a>
+            </li>
+        </ul>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Programming Concepts</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="jupyternotebooks/introduction_to_programming.html">Introduction to Computer Programming</a></li>
+<li class="toctree-l1"><a class="reference internal" href="jupyternotebooks/the_cpp_language.html">The C++ Language</a></li>
+<li class="toctree-l1"><a class="reference internal" href="jupyternotebooks/coding_best_practices.html">Best Practices in Coding</a></li>
+<li class="toctree-l1"><a class="reference internal" href="jupyternotebooks/approachs_to_learning.html">How to Learn C++</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Introduction to C++ Programming</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="jupyternotebooks/firstprogram.html">First C++ Program</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="jupyternotebooks/basic_ideas_and_definitons.html">Learing the Basics</a></li>
+<li class="toctree-l2"><a class="reference internal" href="jupyternotebooks/exercise1.html">Exercise 1</a></li>
+<li class="toctree-l2"><a class="reference internal" href="jupyternotebooks/quiz1.html">Quizzes</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="jupyternotebooks/input_and_output.html">Input and Output</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="jupyternotebooks/printing_to_file.html">Printing to File</a></li>
+<li class="toctree-l2"><a class="reference internal" href="jupyternotebooks/exercise2.html">Exercise 2</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="jupyternotebooks/objects_values_variables_and_constants.html">Objects, Values, Variables, and Constants</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="jupyternotebooks/identifiers.html">Identifiers and Declarations</a></li>
+<li class="toctree-l2"><a class="reference internal" href="jupyternotebooks/types.html">Types in C++</a></li>
+<li class="toctree-l2"><a class="reference internal" href="jupyternotebooks/scope.html">Scope</a></li>
+<li class="toctree-l2"><a class="reference internal" href="jupyternotebooks/arithmetic_data_types.html">Arithmetic Data Types</a></li>
+<li class="toctree-l2"><a class="reference internal" href="jupyternotebooks/char_and_string.html">Characters and Strings</a></li>
+<li class="toctree-l2"><a class="reference internal" href="jupyternotebooks/boolean_type.html">Boolean Data Type</a></li>
+<li class="toctree-l2"><a class="reference internal" href="jupyternotebooks/initialisation.html">Initialisation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="jupyternotebooks/operations_and_operators.html">Operations and Operators</a></li>
+<li class="toctree-l2"><a class="reference internal" href="jupyternotebooks/vector.html">Vectors</a></li>
+<li class="toctree-l2"><a class="reference internal" href="jupyternotebooks/arrays.html">Arrays in C++</a></li>
+<li class="toctree-l2"><a class="reference internal" href="jupyternotebooks/exercise3.html">Exercise 3</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="jupyternotebooks/selection_and_iteration.html">Selection and Iteration</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="jupyternotebooks/if_statements.html">If Statements</a></li>
+<li class="toctree-l2"><a class="reference internal" href="jupyternotebooks/switch_statements.html">Switch Statements</a></li>
+<li class="toctree-l2"><a class="reference internal" href="jupyternotebooks/for_loops.html">For loops</a></li>
+<li class="toctree-l2"><a class="reference internal" href="jupyternotebooks/while_loops.html">While Loops</a></li>
+<li class="toctree-l2"><a class="reference internal" href="jupyternotebooks/exercise4.html">Exercise 4</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="jupyternotebooks/introduction_to_functions.html">Functions</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="jupyternotebooks/exercise5.html">Exercise 5</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="jupyternotebooks/introduction_to_pointers.html">Pointers</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="jupyternotebooks/exercise6.html">Exercise 6</a></li>
+</ul>
+</details></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">C++ Programming in Visual Studio</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="jupyternotebooks/introduction_to_cpp_in_vscode.html">C++ in Visual Studio</a></li>
+<li class="toctree-l1"><a class="reference internal" href="jupyternotebooks/header_files.html">Header Files</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Additional Information</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="jupyternotebooks/glossary.html">Glossary</a></li>
+<li class="toctree-l1"><a class="reference internal" href="jupyternotebooks/solutions_to_exercises.html">Solutions to Exercises</a></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+  </div>
+  
+  <div id="rtd-footer-container"></div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/petermarshall29/book1" target="_blank"
+   class="btn btn-sm btn-source-repository-button dropdown-item"
+   title="Source repository"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/petermarshall29/book1/issues/new?title=Issue%20on%20page%20%2Fgenindex.html&body=Your%20issue%20content%20here." target="_blank"
+   class="btn btn-sm btn-source-issues-button dropdown-item"
+   title="Open an issue"
+   data-bs-placement="left" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()"
+  class="btn btn-sm btn-fullscreen-button"
+  title="Fullscreen mode"
+  data-bs-placement="bottom" data-bs-toggle="tooltip"
+>
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
+  </button>
+`);
+</script>
+
+
+<script>
+document.write(`
+  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+  </button>
+`);
+</script>
+
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1></h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+
+<h1 id="index">Index</h1>
+
+<div class="genindex-jumpbox">
+ <a href="#A"><strong>A</strong></a>
+ | <a href="#B"><strong>B</strong></a>
+ | <a href="#C"><strong>C</strong></a>
+ | <a href="#D"><strong>D</strong></a>
+ | <a href="#E"><strong>E</strong></a>
+ | <a href="#F"><strong>F</strong></a>
+ | <a href="#G"><strong>G</strong></a>
+ | <a href="#H"><strong>H</strong></a>
+ | <a href="#I"><strong>I</strong></a>
+ | <a href="#K"><strong>K</strong></a>
+ | <a href="#L"><strong>L</strong></a>
+ | <a href="#M"><strong>M</strong></a>
+ | <a href="#N"><strong>N</strong></a>
+ | <a href="#O"><strong>O</strong></a>
+ | <a href="#P"><strong>P</strong></a>
+ | <a href="#R"><strong>R</strong></a>
+ | <a href="#S"><strong>S</strong></a>
+ | <a href="#T"><strong>T</strong></a>
+ | <a href="#V"><strong>V</strong></a>
+ 
+</div>
+<h2 id="A">A</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="jupyternotebooks/glossary.html#term-Algorithm"><strong>Algorithm</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Arguments"><strong>Arguments</strong></a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="jupyternotebooks/glossary.html#term-ASCII"><strong>ASCII</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Assignment"><strong>Assignment</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Assignment-Operator"><strong>Assignment Operator</strong></a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="B">B</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="jupyternotebooks/glossary.html#term-Binary"><strong>Binary</strong></a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="jupyternotebooks/glossary.html#term-Binary-File"><strong>Binary File</strong></a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="C">C</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="jupyternotebooks/glossary.html#term-Camel-Case"><strong>Camel Case</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Case-Sensitive"><strong>Case Sensitive</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Casting-to-Type"><strong>Casting to Type</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Char-Type"><strong>Char Type</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Class"><strong>Class</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Class-Members"><strong>Class Members</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Code-Block"><strong>Code Block</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Comments"><strong>Comments</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Compiled-Language"><strong>Compiled Language</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Compiler"><strong>Compiler</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Compound-Statement"><strong>Compound Statement</strong></a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="jupyternotebooks/glossary.html#term-Concatenation"><strong>Concatenation</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Const"><strong>Const</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Constant"><strong>Constant</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Construction"><strong>Construction</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Constructor"><strong>Constructor</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Constructors"><strong>Constructors</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Control-Flow"><strong>Control Flow</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Control-Flow-Statements"><strong>Control Flow Statements</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Copy-Assignment"><strong>Copy Assignment</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Core-Language"><strong>Core Language</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-CPU"><strong>CPU</strong></a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="D">D</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="jupyternotebooks/glossary.html#term-Data-Member"><strong>Data Member</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Declaration"><strong>Declaration</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Declarations"><strong>Declarations</strong></a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="jupyternotebooks/glossary.html#term-Declarator"><strong>Declarator</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Definition"><strong>Definition</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Definitions"><strong>Definitions</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Dynamic-Memory"><strong>Dynamic Memory</strong></a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="E">E</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="jupyternotebooks/glossary.html#term-Embedded-Programs"><strong>Embedded Programs</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Empty-Statement"><strong>Empty Statement</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Entities"><strong>Entities</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Entity"><strong>Entity</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Enumeration"><strong>Enumeration</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Enumerations"><strong>Enumerations</strong></a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="jupyternotebooks/glossary.html#term-Enumerator"><strong>Enumerator</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Escape-Sequences"><strong>Escape Sequences</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Exception"><strong>Exception</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Executable-File"><strong>Executable File</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Expression"><strong>Expression</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Expression-Statement"><strong>Expression Statement</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Expression-Statements"><strong>Expression Statements</strong></a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="F">F</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="jupyternotebooks/glossary.html#term-Falling-Through"><strong>Falling Through</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Floating-Point-Number-Types"><strong>Floating-Point Number Types</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Floating-Point-Numbers"><strong>Floating-Point Numbers</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Flow-Control"><strong>Flow Control</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-For-loop"><strong>For-loop</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Free-store"><strong>Free store</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Function"><strong>Function</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Function-Argument"><strong>Function Argument</strong></a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="jupyternotebooks/glossary.html#term-Function-Arguments"><strong>Function Arguments</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Function-Body"><strong>Function Body</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Function-Call"><strong>Function Call</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Function-Declaration"><strong>Function Declaration</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Function-Definition"><strong>Function Definition</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Function-Parameter"><strong>Function Parameter</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Functional-Programming"><strong>Functional Programming</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Functions"><strong>Functions</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Fundamental-Types"><strong>Fundamental Types</strong></a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="G">G</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="jupyternotebooks/glossary.html#term-Global-Scope"><strong>Global Scope</strong></a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="H">H</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="jupyternotebooks/glossary.html#term-Header-Files"><strong>Header Files</strong></a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="jupyternotebooks/glossary.html#term-Heap"><strong>Heap</strong></a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="I">I</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="jupyternotebooks/glossary.html#term-Identifier"><strong>Identifier</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Immutable"><strong>Immutable</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Infix-Operator"><strong>Infix Operator</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Initialisation"><strong>Initialisation</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Initialiser"><strong>Initialiser</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-initialiser-List"><strong>initialiser List</strong></a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="jupyternotebooks/glossary.html#term-Instruction-Set-Architecture"><strong>Instruction Set Architecture</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-int"><strong>int</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Integer-type"><strong>Integer type</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Iteration"><strong>Iteration</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Iteration-Statement"><strong>Iteration Statement</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Iteration-Statements"><strong>Iteration Statements</strong></a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="K">K</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="jupyternotebooks/glossary.html#term-Keyword"><strong>Keyword</strong></a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="jupyternotebooks/glossary.html#term-Keywords"><strong>Keywords</strong></a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="L">L</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="jupyternotebooks/glossary.html#term-Linkage"><strong>Linkage</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Linker"><strong>Linker</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-List-Initialisation"><strong>List Initialisation</strong></a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="jupyternotebooks/glossary.html#term-Literal"><strong>Literal</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Literals"><strong>Literals</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Local-Variables"><strong>Local Variables</strong></a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="M">M</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="jupyternotebooks/glossary.html#term-Machine-Code"><strong>Machine Code</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Member"><strong>Member</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Memory"><strong>Memory</strong></a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="jupyternotebooks/glossary.html#term-Memory-Address"><strong>Memory Address</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Memory-Management"><strong>Memory Management</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Modulo"><strong>Modulo</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Modulo-Operator"><strong>Modulo Operator</strong></a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="N">N</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="jupyternotebooks/glossary.html#term-Name"><strong>Name</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Named-Object"><strong>Named Object</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Namespace"><strong>Namespace</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Namespaces"><strong>Namespaces</strong></a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="jupyternotebooks/glossary.html#term-Narrowing"><strong>Narrowing</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Null"><strong>Null</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Null-Character"><strong>Null Character</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Null-Statement"><strong>Null Statement</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Numeric-Data-Type"><strong>Numeric Data Type</strong></a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="O">O</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="jupyternotebooks/glossary.html#term-Object-file"><strong>Object file</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Object-files"><strong>Object files</strong></a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="jupyternotebooks/glossary.html#term-Object-oriented-programming"><strong>Object-oriented programming</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Objects"><strong>Objects</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Overloading"><strong>Overloading</strong></a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="P">P</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="jupyternotebooks/glossary.html#term-Passing-by-Constant-Reference"><strong>Passing by Constant Reference</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Passing-by-Reference"><strong>Passing by Reference</strong></a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="jupyternotebooks/glossary.html#term-Programming-Paradigm"><strong>Programming Paradigm</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Programming-Paradigms"><strong>Programming Paradigms</strong></a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="R">R</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="jupyternotebooks/glossary.html#term-Reference"><strong>Reference</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-References"><strong>References</strong></a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="jupyternotebooks/glossary.html#term-Reserved-Characters"><strong>Reserved Characters</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Resource-files"><strong>Resource files</strong></a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="S">S</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="jupyternotebooks/glossary.html#term-Scope"><strong>Scope</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Scope-Resolution-Operator"><strong>Scope Resolution Operator</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Shadowing"><strong>Shadowing</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Stack"><strong>Stack</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Standard-Library"><strong>Standard Library</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Standard-Library-Facilities"><strong>Standard Library Facilities</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Standard-Library-Facility"><strong>Standard Library Facility</strong></a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="jupyternotebooks/glossary.html#term-Statements"><strong>Statements</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Static"><strong>Static</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Static-Memory"><strong>Static Memory</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-String"><strong>String</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-String-Data-Type"><strong>String Data Type</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Switch-Statement"><strong>Switch Statement</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Syntax"><strong>Syntax</strong></a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="T">T</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="jupyternotebooks/glossary.html#term-Template"><strong>Template</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Templates"><strong>Templates</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Translation-unit"><strong>Translation unit</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Translation-units"><strong>Translation units</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Type"><strong>Type</strong></a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="jupyternotebooks/glossary.html#term-Type-Casting"><strong>Type Casting</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Type-Checking"><strong>Type Checking</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Type-Conversion"><strong>Type Conversion</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Type-Safety"><strong>Type Safety</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Type-System"><strong>Type System</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Types"><strong>Types</strong></a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="V">V</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="jupyternotebooks/glossary.html#term-Value"><strong>Value</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Values"><strong>Values</strong></a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="jupyternotebooks/glossary.html#term-Variable"><strong>Variable</strong></a>
+</li>
+      <li><a href="jupyternotebooks/glossary.html#term-Void"><strong>Void</strong></a>
+</li>
+  </ul></td>
+</tr></table>
+
+
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+By Loughborough Physics
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2025.
+      <br/>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script src="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  </body>
+</html>
